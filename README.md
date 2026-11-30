@@ -20,6 +20,10 @@ Ekranlardaki tüm mağaza, ürün ve sipariş bilgileri **demo veridir**; gerçe
 | **Siparişler** | Günün kargoları, bekleyen kaynak siparişleri, sorunlu siparişler. |
 | **Basit mod** | İsteyene yalnız her gün kullanılan ekranları gösteren sade menü. |
 
+## Nasıl yapıldı?
+
+Kod gizli, emek açık: [yapım günlüğü](BUILD-LOG.md) 344 commit'i, 15 çalışma gününü ve 1.740 otomatik testi sayılarla gösterir.
+
 ## Videolar
 
 Her özellik için 20–35 saniyelik kısa anlatımlar:
